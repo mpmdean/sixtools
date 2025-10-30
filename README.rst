@@ -2,6 +2,8 @@
 sixtools
 ===============================
 
+This repo is achival only. Code should be obtained from beamline staff.
+
 .. image:: https://img.shields.io/travis/awalter-bnl/sixtools.svg
         :target: https://travis-ci.org/awalter-bnl/sixtools
 
